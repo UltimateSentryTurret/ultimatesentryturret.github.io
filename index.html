@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101317">
+  <meta name="description" content="UltimateSentryTurret — SENTRY COMMAND. Game quality assurance, testing experience, and portfolio.">
+  <title>UltimateSentryTurret — SENTRY COMMAND</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/terminal.js" defer></script>
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="boot-screen" id="boot-screen" role="status" aria-live="polite">
+    <div class="boot-panel">
+      <div class="boot-mark">
+  <img src="images/sentry-logo.jpg"
+       alt="UltimateSentryTurret Logo"
+       class="boot-logo">
+</div>
+      <p class="eyebrow">SECURE SYSTEM INITIALIZATION</p>
+      <div class="boot-log" id="boot-log"></div>
+      <div class="boot-track"><span id="boot-progress"></span></div>
+      <p class="boot-foot">SENTRY COMMAND // AUTHORIZED ACCESS</p>
+      <button class="text-button" id="skip-boot" type="button">[ SKIP INITIALIZATION ]</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="UltimateSentryTurret home">
+      <img src="images/sentry-logo.jpg"
+     alt="UltimateSentryTurret Logo"
+     class="brand-logo">
+<span class="brand-text">
+    <strong>ULTIMATE SENTRY TURRET</strong>
+    <small>SENTRY COMMAND // QA DIVISION</small>
+</span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav" type="button">MENU <span>☰</span></button>
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+      <a href="#about">01 / ABOUT</a>
+      <a href="#experience">02 / EXPERIENCE</a>
+      <a href="#portfolio">03 / PORTFOLIO</a>
+      <a href="#capabilities">04 / CAPABILITIES</a>
+      <a href="#contact">05 / CONTACT</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> PERSONNEL FILE // UST-001</p>
+        <h1>ULTIMATE<br><span>SENTRY</span>TURRET<span class="red">.</span></h1>
+        <p class="hero-subtitle">GAME QUALITY ASSURANCE <span>//</span> TESTING OPERATIONS</p>
+        <p class="hero-description">Finding issues before players do. Helping developers deliver more polished, reliable, and enjoyable gaming experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#experience">VIEW EXPERIENCE <span>↗</span></a>
+          <a class="button button-ghost" href="#contact">ESTABLISH CONTACT</a>
+        </div>
+      </div>
+      <aside class="hero-console panel">
+        <div class="panel-heading"><span>COMMAND STATUS</span><span class="live-label">● LIVE</span></div>
+        <div class="console-emblem" aria-hidden="true"><div class="emblem-ring"><div class="emblem-core">UST</div></div></div>
+        <div class="console-line"><span>OPERATOR</span><strong>ULTIMATESENTRYTURRET</strong></div>
+        <div class="console-line"><span>ROLE</span><strong>GAME QA TESTER</strong></div>
+        <div class="console-line"><span>FOCUS</span><strong>QUALITY / RELIABILITY</strong></div>
+        <div class="console-line"><span>STATUS</span><strong class="green">AVAILABLE FOR CONTACT</strong></div>
+        <p class="console-note">SYSTEM READY<span class="cursor">_</span></p>
+      </aside>
+    </section>
+
+    <div class="ticker" aria-label="Site specialties">
+      <div class="ticker-track"><span>QUALITY ASSURANCE</span><b>✦</b><span>BUG DETECTION</span><b>✦</b><span>GAMEPLAY TESTING</span><b>✦</b><span>REGRESSION TESTING</span><b>✦</b><span>QUALITY ASSURANCE</span><b>✦</b><span>BUG DETECTION</span><b>✦</b><span>GAMEPLAY TESTING</span><b>✦</b></div>
+    </div>
+
+    <section class="content-section section-wrap" id="about">
+      <div class="section-heading"><p class="eyebrow">01 // PERSONNEL BRIEF</p><h2>ABOUT <span>THE OPERATOR</span></h2></div>
+      <div class="two-column">
+        <p class="large-copy">I'm <strong>UltimateSentryTurret</strong>, also known as <strong>EvilBendy1306</strong>. I enjoy testing games, identifying problems, and helping development teams improve their projects.</p>
+        <div class="panel info-panel"><p class="eyebrow">MISSION OBJECTIVE</p><p>Put games through their paces, document unexpected behavior clearly, and help teams make informed fixes before release.</p></div>
+      </div>
+    </section>
+
+    <article class="panel project-card">
+  <span class="card-index">FILE 001 // FEATURED</span>
+  <h3>KILL IT WITH FIRE! 2</h3>
+  <p class="card-role">COMMUNITY QA TESTER • STEAM</p>
+  <p>
+    Worked directly with the development team as a Community QA
+    Tester. Focused on identifying bugs, gameplay glitches, and
+    unexpected behavior to help improve the overall player experience.
+  </p>
+  <span class="tag">DEVELOPMENT TEAM QA</span>
+</article>
+
+
+
+<article class="panel project-card">
+  <span class="card-index">FILE 002 // RESTRICTED</span>
+  <h3>PRESSURE</h3>
+  <p class="card-role">GAME TESTING • ROBLOX</p>
+  <p>
+    Participated in testing associated with Pressure.
+    Specific testing activities, findings, and project
+    information are withheld in accordance with
+    confidentiality obligations.
+  </p>
+  <span class="tag">NDA PROTECTED</span>
+</article>
+
+
+<article class="panel project-card">
+  <span class="card-index">FILE 003</span>
+  <h3>ELEONS</h3>
+  <p class="card-role">GAME QA TESTING • ROBLOX</p>
+  <p>
+    Tested gameplay mechanics and features while identifying
+    bugs, glitches, and unexpected behavior. Provided feedback
+    to help improve gameplay functionality and overall quality.
+  </p>
+  <span class="tag">GAMEPLAY & BUG TESTING</span>
+</article>
+
+
+<article class="panel project-card">
+  <span class="card-index">FILE 004</span>
+  <h3>GAMEPLAY & UPDATE TESTING</h3>
+  <p class="card-role">FEATURE TESTING • ROBLOX</p>
+  <p>
+    Tested gameplay features, multiplayer functionality, updates,
+    and newly introduced content. Checked for unexpected behavior
+    and helped identify issues before and after updates.
+  </p>
+  <span class="tag">GAMEPLAY VALIDATION</span>
+</article>
+
+    <section class="content-section section-wrap" id="portfolio">
+      <div class="section-heading"><p class="eyebrow">03 // EVIDENCE ARCHIVE</p><h2>QA <span>PORTFOLIO</span></h2><p class="section-intro">A few examples of how testing findings are documented. These are sample placeholders, not claims about real defects.</p></div>
+      
+<article class="panel bug-report">
+
+    <div class="bug-top">
+        <div>
+            <p class="eyebrow">SENTRY QA DATABASE // REPORT 001</p>
+            <h3>Player Movement Lock After Interaction</h3>
+        </div>
+        <span class="severity">DEMONSTRATION REPORT</span>
+    </div>
+
+    <div class="report-meta">
+        <div>
+            <span class="field-label">REPORT ID</span>
+            <strong>UST-QA-001</strong>
+        </div>
+        <div>
+            <span class="field-label">CATEGORY</span>
+            <strong>GAMEPLAY</strong>
+        </div>
+        <div>
+            <span class="field-label">PRIORITY</span>
+            <strong class="priority-medium">MEDIUM</strong>
+        </div>
+        <div>
+            <span class="field-label">STATUS</span>
+            <strong class="green">DOCUMENTED</strong>
+        </div>
+    </div>
+
+    <div class="report-description">
+        <span class="field-label">ISSUE DESCRIPTION</span>
+        <p>
+            A hypothetical gameplay issue where player movement
+            becomes unavailable after completing an interaction.
+            The player is unable to resume normal movement without
+            additional input or restarting the interaction.
+        </p>
+    </div>
+
+    <div class="bug-steps">
+
+        <div>
+            <span class="field-label">STEPS TO REPRODUCE</span>
+            <ol>
+                <li>Launch the demonstration test build.</li>
+                <li>Load into the designated test environment.</li>
+                <li>Approach an interactive object.</li>
+                <li>Activate the interaction.</li>
+                <li>Attempt to move after the interaction finishes.</li>
+            </ol>
+        </div>
+
+        <div>
+            <span class="field-label">EXPECTED RESULT</span>
+            <p>
+                Player movement should resume normally after
+                the interaction has completed.
+            </p>
+
+            <span class="field-label">ACTUAL RESULT</span>
+            <p>
+                In this hypothetical example, movement remains
+                unavailable after the interaction.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="report-footer">
+        <span>AUTHOR: ULTIMATESENTRYTURRET</span>
+        <span>CLASSIFICATION: SAMPLE ONLY</span>
+    </div>
+
+</article>
+
+
+<article class="panel bug-report">
+  <div class="bug-top">
+    <span class="card-index">SENTRY QA DATABASE // REPORT 002</span>
+    <span class="severity">MEDIUM</span>
+  </div>
+
+  <h3>Player Position Desynchronization</h3>
+
+  <div class="report-meta">
+    <span>REPORT ID: UST-QA-002</span>
+    <span>CATEGORY: MULTIPLAYER</span>
+    <span>STATUS: DOCUMENTED</span>
+  </div>
+
+  <p class="report-description">
+    SAMPLE ISSUE: A player's displayed position does not
+    consistently match their actual position during multiplayer
+    gameplay.
+  </p>
+
+  <div class="bug-steps">
+    <h4>STEPS TO REPRODUCE</h4>
+    <ol>
+      <li>Join a multiplayer game with another player.</li>
+      <li>Have both players move around the same area.</li>
+      <li>Observe the other player's displayed position.</li>
+    </ol>
+    <h4>EXPECTED RESULT</h4>
+    <p>Player positions should remain synchronized between clients.</p>
+    <h4>ACTUAL RESULT</h4>
+    <p>In this hypothetical example, a player's displayed position may temporarily differ.</p>
+  </div>
+
+  <div class="report-footer">
+    <span>AUTHOR: ULTIMATESENTRYTURRET</span>
+    <span>SAMPLE ONLY // NOT A REAL DEFECT</span>
+  </div>
+</article>
+
+
+<article class="panel bug-report">
+  <div class="bug-top">
+    <span class="card-index">SENTRY QA DATABASE // REPORT 003</span>
+    <span class="severity">LOW</span>
+  </div>
+
+  <h3>New Feature Interaction Failure</h3>
+
+  <div class="report-meta">
+    <span>REPORT ID: UST-QA-003</span>
+    <span>CATEGORY: FEATURE TESTING</span>
+    <span>STATUS: DOCUMENTED</span>
+  </div>
+
+  <p class="report-description">
+    SAMPLE ISSUE: A newly introduced gameplay feature does not
+    respond correctly under certain interaction conditions.
+  </p>
+
+  <div class="bug-steps">
+    <h4>STEPS TO REPRODUCE</h4>
+    <ol>
+      <li>Launch the updated game.</li>
+      <li>Locate the newly introduced feature.</li>
+      <li>Attempt to interact with it under different conditions.</li>
+    </ol>
+    <h4>EXPECTED RESULT</h4>
+    <p>The feature should respond consistently as intended.</p>
+    <h4>ACTUAL RESULT</h4>
+    <p>In this hypothetical example, the feature may fail to respond.</p>
+  </div>
+
+  <div class="report-footer">
+    <span>AUTHOR: ULTIMATESENTRYTURRET</span>
+    <span>SAMPLE ONLY // NOT A REAL DEFECT</span>
+  </div>
+</article>
+
+   
+<section class="content-section section-wrap" id="capabilities">
+  <div class="section-heading">
+    <p class="eyebrow">04 // OPERATOR SKILLSET</p>
+    <h2>TESTING <span>CAPABILITIES</span></h2>
+    <p class="section-intro">
+      Practical QA skills developed through hands-on testing
+      across multiple game projects.
+    </p>
+  </div>
+
+  <div class="capability-grid">
+    <article class="panel capability-card">
+      <span class="card-index">SKILL 001</span>
+      <h3>BUG IDENTIFICATION</h3>
+      <p>
+        Finding gameplay bugs, glitches, unexpected behavior,
+        and other issues that affect the player experience.
+      </p>
+    </article>
+
+    <article class="panel capability-card">
+      <span class="card-index">SKILL 002</span>
+      <h3>BUG REPRODUCTION</h3>
+      <p>
+        Retesting issues and identifying the actions or
+        conditions needed to reproduce them.
+      </p>
+    </article>
+
+    <article class="panel capability-card">
+      <span class="card-index">SKILL 003</span>
+      <h3>GAMEPLAY TESTING</h3>
+      <p>
+        Evaluating gameplay mechanics, interactions,
+        progression, and overall functionality.
+      </p>
+    </article>
+
+    <article class="panel capability-card">
+      <span class="card-index">SKILL 004</span>
+      <h3>MULTIPLAYER TESTING</h3>
+      <p>
+        Checking multiplayer functionality and looking
+        for issues that affect shared gameplay.
+      </p>
+    </article>
+
+    <article class="panel capability-card">
+      <span class="card-index">SKILL 005</span>
+      <h3>UPDATE VALIDATION</h3>
+      <p>
+        Testing new features, content, and updates
+        for unexpected problems.
+      </p>
+    </article>
+
+    <article class="panel capability-card">
+      <span class="card-index">SKILL 006</span>
+      <h3>QUALITY FEEDBACK</h3>
+      <p>
+        Communicating discovered issues and providing
+        useful feedback to developers.
+      </p>
+    </article>
+  </div>
+</section>
+
+
+    
+
+<section class="contact-section section-wrap" id="contact">
+  <div class="section-heading">
+    <p class="eyebrow">05 // COMMUNICATIONS</p>
+    <h2>OPEN A <span>CHANNEL</span></h2>
+  </div>
+
+  <div class="panel contact-panel">
+    <div class="contact-intro">
+      <p class="large-copy">
+        Have a project that needs another set of eyes?
+      </p>
+      <p class="muted">
+        Reach out through one of the channels below.
+      </p>
+    </div>
+
+    <div class="contact-links">
+      <a href="mailto:prospective.whale.ebfh@shieldedpost.net">
+        EMAIL ↗
+      </a>
+
+      <a href="https://discord.com/users/859478575928836166"
+         target="_blank"
+         rel="noopener noreferrer">
+        DISCORD: UltimateSentryTurret ↗
+      </a>
+
+      <a href="https://www.roblox.com/users/903811088/profile"
+         target="_blank"
+         rel="noopener noreferrer">
+        ROBLOX ↗
+      </a>
+    </div>
+  </div>
+</section>
+
+
