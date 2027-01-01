@@ -1714,13 +1714,72 @@ body.signal-interference {
     outline: none;
 }
 
-.mini-terminal-output .terminal-error {
+
+/* Terminal response colors */
+.mini-terminal-output.terminal-error {
     color: #ff536b;
 }
 
-.mini-terminal-output .terminal-success {
+.mini-terminal-output.terminal-success {
     color: #c084fc;
 }
+
+/* Keep the terminal visually contained */
+.mini-terminal {
+    width: 100%;
+    overflow: hidden;
+    margin-top: 18px;
+    padding: 14px;
+    background: #09070e;
+    border: 1px solid #49315e;
+    box-shadow: inset 0 0 14px #b45aff0a;
+}
+
+.mini-terminal-output {
+    min-height: 35px;
+    max-height: 190px;
+    overflow-y: auto;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+    margin-bottom: 12px;
+    color: #c084fc;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+#mini-terminal-form {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 8px;
+    padding-top: 10px;
+    border-top: 1px solid #382b48;
+}
+
+#mini-terminal-form label {
+    flex-shrink: 0;
+    color: #a45bda;
+    font-size: 10px;
+}
+
+#mini-terminal-input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    padding: 3px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #e4d1ff;
+    font-family: monospace;
+    font-size: 10px;
+    caret-color: #c084fc;
+}
+
+#mini-terminal-input:focus-visible {
+    box-shadow: 0 1px 0 #c084fc;
+}
+
 
 /* ==========================================
    EVILBENDY1306 — PRIVATE TRANSMISSION
@@ -1864,4 +1923,42 @@ body.signal-interference {
     .bendy-notification-message p {
         animation: none;
     }
+}
+
+
+/* ==========================================
+   UST EMBLEM — INTERACTIVE GLOW
+========================================== */
+
+.console-emblem {
+    border: none;
+    outline: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.console-emblem .emblem-ring {
+    transition:
+        border-color .25s ease,
+        box-shadow .25s ease,
+        filter .25s ease;
+}
+
+.console-emblem:hover .emblem-ring {
+    border-color: #d9b4ff;
+    box-shadow:
+        0 0 18px #b45aff88,
+        0 0 35px #b45aff55,
+        0 0 55px #7934b544;
+    filter: brightness(1.2);
+}
+
+.console-emblem:focus-visible .emblem-ring {
+    outline: 2px solid #d9b4ff;
+    outline-offset: 7px;
+    box-shadow: 0 0 25px #b45aff99;
+}
+
+.console-emblem:active .emblem-ring {
+    transform: scale(.96);
 }
