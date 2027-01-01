@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png" href="favicon.jpg">
+  <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/terminal.js" defer></script>
 </head>
@@ -64,12 +64,38 @@
       </div>
       <aside class="hero-console panel">
         <div class="panel-heading"><span>COMMAND STATUS</span><span class="live-label">● LIVE</span></div>
-        <div class="console-emblem" aria-hidden="true"><div class="emblem-ring"><div class="emblem-core">UST</div></div></div>
+        <button
+    class="console-emblem"
+    id="final-directive-trigger"
+    type="button"
+    aria-label="Activate restricted transmission"
+>
+    <div class="emblem-ring">
+        <div class="emblem-core">UST</div>
+    </div>
+</button>
         <div class="console-line"><span>OPERATOR</span><strong>ULTIMATESENTRYTURRET</strong></div>
         <div class="console-line"><span>ROLE</span><strong>GAME QA TESTER</strong></div>
         <div class="console-line"><span>FOCUS</span><strong>QUALITY / RELIABILITY</strong></div>
         <div class="console-line"><span>STATUS</span><strong class="green">AVAILABLE FOR CONTACT</strong></div>
         <p class="console-note">SYSTEM READY<span class="cursor">_</span></p>
+        <div class="mini-terminal">
+    <div class="mini-terminal-output" id="mini-terminal-output"
+         aria-live="polite">
+        SENTRY COMMAND INTERFACE READY.
+    </div>
+
+    <form id="mini-terminal-form">
+        <label for="mini-terminal-input">SENTRY@COMMAND:~$</label>
+        <input
+            type="text"
+            id="mini-terminal-input"
+            autocomplete="off"
+            spellcheck="false"
+            aria-label="Enter terminal command"
+        >
+    </form>
+</div>
       </aside>
     </section>
 
@@ -127,15 +153,22 @@
 
 
 <article class="panel project-card">
-  <span class="card-index">FILE 004</span>
-  <h3>GAMEPLAY & UPDATE TESTING</h3>
-  <p class="card-role">FEATURE TESTING • ROBLOX</p>
-  <p>
-    Tested gameplay features, multiplayer functionality, updates,
-    and newly introduced content. Checked for unexpected behavior
-    and helped identify issues before and after updates.
-  </p>
-  <span class="tag">GAMEPLAY VALIDATION</span>
+    <span class="card-index">FILE 004 // FEATURED</span>
+
+    <h3>BATTLE CARS</h3>
+
+    <p class="card-role">
+        LEAD TESTER • ROAD RAGE STUDIOS
+    </p>
+
+    <p>
+        Serving as Lead Tester, primarily responsible for
+        testing game updates and evaluating new changes
+        to identify bugs, glitches, and unexpected behavior
+        before release.
+    </p>
+
+    <span class="tag">UPDATE VALIDATION</span>
 </article>
 
     <section class="content-section section-wrap" id="portfolio">
