@@ -1034,9 +1034,9 @@ window.terminalClearTimer = setTimeout(
     document.hidden ||
     archiveOpen ||
     directiveOpen ||
-    bendyOpen
+    transmissionOpen
 ) {
-    scheduleTransmission();
+    scheduleMessage();
     return;
 }
 
